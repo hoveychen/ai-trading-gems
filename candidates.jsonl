@@ -59117,7 +59117,7 @@
 {"id": "1xvt3ni", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1xvvz0b", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 806, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1xvw14x", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1xvy1aw", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 905, "author_followup_chars": 0, "author_followup_count": 0, "score": 6, "num_comments": 7}}
+{"id": "1xvy1aw", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 905, "author_followup_chars": 0, "author_followup_count": 0, "score": 6, "num_comments": 8}}
 {"id": "1xvyl3y", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 1}}
 {"id": "1xvz6q6", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1xw0pgc", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
@@ -59136,13 +59136,13 @@
 {"id": "1xwaqco", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
 {"id": "1xwauwv", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 302, "author_followup_chars": 193, "author_followup_count": 2, "score": 0, "num_comments": 5}}
 {"id": "1xwb6h1", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1673, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1xwcdq4", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 3119, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 11}}
+{"id": "1xwcdq4", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 3119, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 13}}
 {"id": "1xwcem0", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 2829, "author_followup_chars": 0, "author_followup_count": 0, "score": 4, "num_comments": 5}}
 {"id": "1xwck5p", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
 {"id": "1xwcohk", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 771, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 7}}
-{"id": "1xwd9nb", "candidate": true, "reasons": ["body>=300", "author_followup>=300", "comments>=15"], "signals": {"body_len": 1770, "author_followup_chars": 7273, "author_followup_count": 21, "score": 16, "num_comments": 48}}
+{"id": "1xwd9nb", "candidate": true, "reasons": ["body>=300", "author_followup>=300", "comments>=15"], "signals": {"body_len": 1770, "author_followup_chars": 7311, "author_followup_count": 22, "score": 15, "num_comments": 52}}
 {"id": "1xweqap", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 18, "author_followup_count": 1, "score": 2, "num_comments": 3}}
-{"id": "1xwevrh", "candidate": true, "reasons": ["body>=300", "author_followup>=300", "score>=20"], "signals": {"body_len": 13568, "author_followup_chars": 727, "author_followup_count": 3, "score": 24, "num_comments": 10}}
+{"id": "1xwevrh", "candidate": true, "reasons": ["body>=300", "author_followup>=300", "score>=20"], "signals": {"body_len": 13568, "author_followup_chars": 727, "author_followup_count": 3, "score": 38, "num_comments": 11}}
 {"id": "1xwgu2k", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1xwitff", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 132, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1xwj9yp", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 2}}
@@ -59154,10 +59154,10 @@
 {"id": "1xwo4ih", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
 {"id": "1xwqfky", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 262, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 2}}
 {"id": "1xwqjob", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1xwtbud", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 219, "author_followup_chars": 0, "author_followup_count": 0, "score": 6, "num_comments": 1}}
-{"id": "1xwuqnk", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 352, "author_followup_chars": 1065, "author_followup_count": 1, "score": 1, "num_comments": 4}}
+{"id": "1xwtbud", "candidate": true, "reasons": ["author_followup>=300"], "signals": {"body_len": 219, "author_followup_chars": 602, "author_followup_count": 1, "score": 7, "num_comments": 3}}
+{"id": "1xwuqnk", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 352, "author_followup_chars": 1065, "author_followup_count": 1, "score": 3, "num_comments": 4}}
 {"id": "1xwutnw", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1xwvaes", "candidate": true, "reasons": ["author_followup>=300"], "signals": {"body_len": 94, "author_followup_chars": 452, "author_followup_count": 2, "score": 6, "num_comments": 13}}
+{"id": "1xwvaes", "candidate": true, "reasons": ["author_followup>=300", "comments>=15"], "signals": {"body_len": 94, "author_followup_chars": 452, "author_followup_count": 2, "score": 7, "num_comments": 15}}
 {"id": "1xwvdpm", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 824, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 1}}
 {"id": "1xwvhma", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 1234, "author_followup_chars": 332, "author_followup_count": 1, "score": 0, "num_comments": 2}}
 {"id": "1xwz3w2", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
@@ -59440,7 +59440,7 @@
 {"id": "1y0d7y9", "candidate": true, "reasons": ["body>=300", "comments>=15"], "signals": {"body_len": 608, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 37}}
 {"id": "1y0d8ok", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1y0dcsb", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y0dzy3", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 1}}
+{"id": "1y0dzy3", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 0}}
 {"id": "1y0e0fy", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 465, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1y0e0ur", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 375, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1y0e15k", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 33, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
@@ -59476,10 +59476,10 @@
 {"id": "1y0xxsz", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1791, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1y0yws1", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1225, "author_followup_chars": 0, "author_followup_count": 0, "score": 8, "num_comments": 11}}
 {"id": "1y0z5yv", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y0zkl0", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y0zkl0", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
 {"id": "1y12p8u", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 225, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
 {"id": "1y12syn", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 548, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y13mho", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 701, "author_followup_chars": 180, "author_followup_count": 1, "score": 5, "num_comments": 2}}
+{"id": "1y13mho", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 701, "author_followup_chars": 180, "author_followup_count": 1, "score": 8, "num_comments": 2}}
 {"id": "1y14mdl", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 340, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1y159o2", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 0}}
 {"id": "1y15u05", "candidate": false, "reasons": ["promo_link_no_substance"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
@@ -59489,29 +59489,54 @@
 {"id": "1y18adk", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 2359, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 0}}
 {"id": "1y19fz2", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 2516, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1y1ava4", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1465, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1b1ky", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 1585, "author_followup_chars": 850, "author_followup_count": 1, "score": 2, "num_comments": 2}}
-{"id": "1y1bjz4", "candidate": true, "reasons": ["body>=300", "author_followup>=300", "score>=20"], "signals": {"body_len": 5204, "author_followup_chars": 4157, "author_followup_count": 7, "score": 32, "num_comments": 12}}
+{"id": "1y1b1ky", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 1585, "author_followup_chars": 850, "author_followup_count": 1, "score": 1, "num_comments": 2}}
+{"id": "1y1bjz4", "candidate": true, "reasons": ["body>=300", "author_followup>=300", "score>=20", "comments>=15"], "signals": {"body_len": 5204, "author_followup_chars": 4757, "author_followup_count": 8, "score": 49, "num_comments": 21}}
 {"id": "1y1c4tl", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 494, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1ecg0", "candidate": true, "reasons": ["body>=300", "author_followup>=300", "comments>=15"], "signals": {"body_len": 1219, "author_followup_chars": 2304, "author_followup_count": 11, "score": 10, "num_comments": 18}}
+{"id": "1y1ecg0", "candidate": true, "reasons": ["body>=300", "author_followup>=300", "comments>=15"], "signals": {"body_len": 1219, "author_followup_chars": 2335, "author_followup_count": 12, "score": 13, "num_comments": 24}}
 {"id": "1y1esya", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 1}}
 {"id": "1y1f780", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
 {"id": "1y1ff69", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 731, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
 {"id": "1y1fjjd", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1fpic", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1235, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 2}}
-{"id": "1y1iv3q", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 1}}
+{"id": "1y1fpic", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 1235, "author_followup_chars": 810, "author_followup_count": 2, "score": 2, "num_comments": 5}}
+{"id": "1y1iv3q", "candidate": true, "reasons": ["author_followup>=300"], "signals": {"body_len": 0, "author_followup_chars": 2566, "author_followup_count": 1, "score": 2, "num_comments": 3}}
 {"id": "1y1iwmo", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 3, "num_comments": 1}}
-{"id": "1y1j1fj", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1880, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y1j1fj", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1880, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 0}}
 {"id": "1y1k7tv", "candidate": true, "reasons": ["author_followup>=300"], "signals": {"body_len": 0, "author_followup_chars": 542, "author_followup_count": 1, "score": 2, "num_comments": 3}}
 {"id": "1y1l3tp", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1rp40", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1rpg2", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y1rp40", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
+{"id": "1y1rpg2", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 1}}
 {"id": "1y1rueh", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
 {"id": "1y1s0w7", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1s1tx", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 7319, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 1}}
-{"id": "1y1s8yl", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1szap", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1761, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1vq2y", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1vuq3", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1349, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1vz36", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
-{"id": "1y1wnnx", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y1s1tx", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 7319, "author_followup_chars": 3932, "author_followup_count": 3, "score": 18, "num_comments": 10}}
+{"id": "1y1s8yl", "candidate": true, "reasons": ["author_followup>=300"], "signals": {"body_len": 0, "author_followup_chars": 362, "author_followup_count": 1, "score": 3, "num_comments": 3}}
+{"id": "1y1szap", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 1761, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 1}}
+{"id": "1y1vq2y", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 3}}
+{"id": "1y1vuq3", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 1349, "author_followup_chars": 513, "author_followup_count": 3, "score": 3, "num_comments": 8}}
+{"id": "1y1vz36", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
+{"id": "1y1wnnx", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 1}}
 {"id": "1y1wpst", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y21q5c", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
+{"id": "1y22wer", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
+{"id": "1y23iaw", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 2064, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 1}}
+{"id": "1y23vlw", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 60, "author_followup_chars": 0, "author_followup_count": 0, "score": 4, "num_comments": 1}}
+{"id": "1y24er1", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y24krs", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 2776, "author_followup_chars": 1245, "author_followup_count": 3, "score": 4, "num_comments": 6}}
+{"id": "1y24u6x", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 953, "author_followup_chars": 62, "author_followup_count": 1, "score": 1, "num_comments": 3}}
+{"id": "1y26s4d", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y26sej", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 0, "author_followup_chars": 54, "author_followup_count": 1, "score": 1, "num_comments": 6}}
+{"id": "1y27992", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 77, "author_followup_chars": 0, "author_followup_count": 0, "score": 2, "num_comments": 0}}
+{"id": "1y286kt", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y287rf", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 278, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
+{"id": "1y293bd", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y2948r", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 403, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 1}}
+{"id": "1y2cvcp", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 329, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y2cxj0", "candidate": true, "reasons": ["body>=300", "author_followup>=300"], "signals": {"body_len": 329, "author_followup_chars": 1307, "author_followup_count": 4, "score": 3, "num_comments": 8}}
+{"id": "1y2d64z", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 616, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y2d6i2", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 581, "author_followup_chars": 0, "author_followup_count": 0, "score": 6, "num_comments": 7}}
+{"id": "1y2dyws", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 0, "num_comments": 0}}
+{"id": "1y2g05x", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y2lwgm", "candidate": true, "reasons": ["body>=300"], "signals": {"body_len": 746, "author_followup_chars": 107, "author_followup_count": 1, "score": 2, "num_comments": 2}}
+{"id": "1y2nd4k", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y2o70t", "candidate": false, "reasons": ["no_substance_signal"], "signals": {"body_len": 261, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y2o7vy", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
+{"id": "1y2oyic", "candidate": false, "reasons": ["nothing_to_read"], "signals": {"body_len": 0, "author_followup_chars": 0, "author_followup_count": 0, "score": 1, "num_comments": 0}}
